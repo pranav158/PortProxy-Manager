@@ -53,7 +53,6 @@ bld/
 # Executables
 *.out
 *.app
-*.bat
 
 # Windows image file caches
 Thumbs.db
