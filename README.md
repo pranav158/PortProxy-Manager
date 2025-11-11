@@ -176,6 +176,27 @@ ip=10.0.0.50
 - **Persistent Rules**: Port proxies remain active after reboot
 - **TCP Only**: Currently supports TCP port forwarding only
 
+### 🛡️ Antivirus False Positives
+
+Some antivirus software may flag this application as suspicious. This is a **false positive** and is common for system administration tools because:
+
+- The program requires Administrator privileges
+- It modifies Windows Firewall rules
+- It executes system commands (netsh)
+
+**This is legitimate software.** You can:
+- Review the source code (it's open source!)
+- Compile it yourself from source
+- Add an exception in your antivirus software
+- Submit the file to your antivirus vendor as a false positive
+
+**Why it's safe:**
+- ✅ Open source - all code is visible
+- ✅ No network connections except local system commands
+- ✅ No data collection or telemetry
+- ✅ Uses only built-in Windows features (netsh)
+- ✅ Stores only IP history locally in AppData
+
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to:
